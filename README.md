@@ -1,6 +1,16 @@
 # mako_ai
 
-Asistente de código local con Ollama. Una sola ventana de escritorio titulada **mako_ai**.
+<div align="center">
+
+![mako_ai](docs/present.png)
+
+**Asistente de código local con Ollama** — Una sola ventana de escritorio, IA 100% offline.
+
+`Python` · `Flask` · `Ollama` · `pywebview`
+
+</div>
+
+---
 
 ## Arquitectura
 
@@ -63,4 +73,3 @@ Edita `config.json`:
 
 - Python 3.9+
 - Ollama instalado ([ollama.com/download](https://ollama.com/download))
-# mak_ai

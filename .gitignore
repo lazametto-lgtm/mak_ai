@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Entorno e IDE
+.env
+.vscode/
+.idea/
+
+# Rust
+launchers/rust/target/
+
+# Node
+node_modules/
+
+# Datos locales generados
+*.log

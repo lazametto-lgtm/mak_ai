@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ titulo }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>mako_ai</h1>
+        <span class="badge">⚡ {{ modelo }} | local</span>
+    </header>
+
+    <main class="chat" id="chat">
+        <div class="msg ai-msg">
+            <strong>¡Hola! Soy mako_ai, corriendo localmente en tu PC.</strong><br><br>
+            Puedo ayudarte con código Python, algoritmos, debugging y explicaciones.<br>
+            <em>Escribe tu pregunta o usa el micrófono.</em>
+        </div>
+        <div class="typing" id="typing">mako_ai está pensando...</div>
+    </main>
+
+    <footer class="input-area">
+        <textarea id="user-input" placeholder="Ej: crea una función quicksort y explícala paso a paso"></textarea>
+        <button class="btn btn-voice" id="btn-voice" onclick="toggleVoice()" title="Hablar">🎤</button>
+        <button class="btn btn-send" onclick="sendMessage()">Enviar ➤</button>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

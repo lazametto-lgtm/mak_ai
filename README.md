@@ -63,3 +63,4 @@ Edita `config.json`:
 
 - Python 3.9+
 - Ollama instalado ([ollama.com/download](https://ollama.com/download))
+# mak_ai
